@@ -1,7 +1,7 @@
 프로젝트 기획서 <br>
  - [pillLaw_기획서.docx](https://github.com/user-attachments/files/18636256/pillLaw_.docx)
 
-요구사항 정의서
+요구사항 정의서 및 WBS
  - https://docs.google.com/spreadsheets/d/1o4Ndx8dkJdXNsA6jhgpkWaNA_DqobPolEQ21z2IWxNE/edit?usp=sharing
 
 ERD diagram
